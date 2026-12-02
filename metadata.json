@@ -1,0 +1,6 @@
+{
+  "name": "Bijagós Bissau - Cosméticos & Detergentes",
+  "description": "Plataforma oficial de Cosméticos & Detergentes na Guiné-Bissau. Conectado ao canal do WhatsApp com catálogo, pedidos rápidos e suporte em Crioulo e Português.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
